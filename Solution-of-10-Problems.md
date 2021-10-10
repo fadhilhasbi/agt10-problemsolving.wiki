@@ -17,5 +17,17 @@ Kita tambahakn variasi dengan membuat script baru PlayerControllerClick.cs sebag
 ### Problem 6 - Spawning GameObject
 Buat sebuah prefabs terlebih dahulu, dalam game yang saya buat terdapat 5 macam square yang memilik warna hijau, kuning, merah, biru, dan ungu. Setelah prefabs dibuat, kita tambahkan gameobject collectibles sebagai parent untuk menampung clone prefabs yang kita buat. Setelah itu, tambahkan script SpawnItems.cs sebagai component gameobject collectibles.
 
+### Problem 7 - Mengimplementasikan Event Ontrigger
+Fungsi dari OntriggerEnter2D disini adalah ketika gameobject menabrak object lainnya seperti pada kasus ini object circle yang digerakkan pemain akan mendapatkan score jika berhasil menabrak object square. Selengkapnya bisa diperhatikan pada build dan script yang digunakan.
+
+### Problem 8 - Variasi dari Problem 7 dengan menambahkan timer 3 detik untuk spawn gameobject square
+Dalam hal ini kita akan membuat solusi untuk event ketika player menabrakkan object ke square maka spawn object baru akan muncul setelah 3 detik dan object tersebut tidak boleh di-spawn di dalam lingkaran.
+
+### Problem 9 - Menambahkan fitur
+Fitur yang ditambahkan adalah fitur timer dan gameover screen
+
+### Problem 10 - Build keseluruhan problem 1-9 dan tambahan menu
+Menu yang ditambahkan adalah menu untuk seleksi problem 1-9.
+
 ### Kesimpulan
 Penjelasan yang diberikan adalah menurut pandangan peserta sebagai newbie yang masih perlu banyak belajar! Maka jika ada kesalahan atau ketidaktepatan di dalam penjelasan mohon berkenan untuk dikoreksi.
